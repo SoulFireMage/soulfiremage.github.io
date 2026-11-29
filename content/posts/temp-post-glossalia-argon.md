@@ -1,6 +1,6 @@
 ---
 title: Temp post - Glossalia argon
-date: ''
+date: 2026-11-29T13:48:52Z
 draft: false
 description: Posted to share an llm response to a Glossalia sample
 tags: []

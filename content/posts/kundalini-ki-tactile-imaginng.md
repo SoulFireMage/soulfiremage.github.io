@@ -1,6 +1,6 @@
 ---
 title: Kundalini, Ki, Tactile imaginng
-date: ''
+date: 2026-11-08T19:16:30Z
 draft: false
 description: A brief description where I attempt to teach something I've been able to do since I was 7
 tags:

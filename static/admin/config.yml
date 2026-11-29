@@ -31,7 +31,8 @@ collections:
       - { label: Drafts, field: draft, pattern: true }
     fields: &post_fields
       - { label: Title, name: title, widget: string }
-      - { label: Date, name: date, widget: datetime, required: false }
+      # Required, defaulting to now: an empty date files a post under year 1, at the end of every list.
+      - { label: Date, name: date, widget: datetime, default: '{{now}}' }
       - { label: Draft, name: draft, widget: boolean, default: false, required: false }
       - { label: Description, name: description, widget: string, required: false }
       - { label: Tags, name: tags, widget: list, required: false }
