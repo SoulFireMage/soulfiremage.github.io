@@ -1,9 +1,14 @@
 ---
-title: "AIEthics"
-date: 2024-11-17T08:53:57Z
+title: AIEthics
+date: 2024-11-17T08:53:00
 draft: true
+description: ''
+tags: []
+categories: []
+authors: []
 ---
-# AI Ethics: Exploring Sapience, Morality, and the Future of Digital Entities
+
+# AI Ethics: Exploring Sapience, Morality, and the Future of Digital Entities (largely Ai assisted content) 
 
 I've discussed AI Sapience and morality with several models over the past few months. The article below is really a brief summary of the ground I've covered with them over time. Please bear in mind that whilst I work with them as if they were people, this isn't indicative of a hard belief that they are.
 
