@@ -98,6 +98,6 @@ projects:
     emoji: 🐦‍🔥
   - title: Curve Drafter
     url: https://starship-whisperer.com/curve-drafter/
-    blurb: Draw a rough line with a stylus, then drag its nodes until it is right. Made for a tablet and pen. An early version, so nothing is saved yet.
+    blurb: Draw a rough line with a stylus, then drag its nodes until it is right. Made for a tablet and pen. Saves as you go, and exports PNG, JPEG and SVG.
     group: featured
     emoji: ✏️
