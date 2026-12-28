@@ -96,3 +96,8 @@ projects:
       Not for use with Apocalypse, Demon or Elder God Summoning, Love Spells or Invoking Aktarian Starships. Use as your own risk :P
     group: featured
     emoji: 🐦‍🔥
+  - title: Curve Drafter
+    url: https://starship-whisperer.com/curve-drafter/
+    blurb: Draw a rough line with a stylus, then drag its nodes until it is right. Made for a tablet and pen. An early version, so nothing is saved yet.
+    group: featured
+    emoji: ✏️
