@@ -101,3 +101,10 @@ projects:
     blurb: Draw a rough line with a stylus, then drag its nodes until it is right. Made for a tablet and pen. Saves as you go, and exports PNG, JPEG and SVG.
     group: featured
     emoji: ✏️
+  - title: AI written fiction
+    url: NA
+    blurb: |-
+      Books written via Taleflare book writing. Orchestrated by Claude, chapter plan by deepseek, writer models vary. 
+      Only the overall concept for each is mine. The rest is 100% AI and written for MY entertainment. If you see no link, I've remained undecided about sharing them.
+    group: more
+    emoji: ''
